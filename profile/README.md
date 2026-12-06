@@ -6,7 +6,7 @@ The agents (Claude, Codex, Gemini, OpenCode) do the engineering. nexus-agents en
 
 ## Status
 
-Org created 2026-05-17 as the canonical home for the nexus-agents ecosystem. Repo migration from `github.com/williamzujkowski/nexus-*` (and related projects) is **complete** — every repo below now lives here. Old clone URLs auto-redirect, but please re-point existing remotes to `github.com/nexus-substrate/<repo>`.
+The organization was created on 2026-05-17 as the home of the nexus-agents ecosystem. The public projects listed below are hosted under `github.com/nexus-substrate`.
 
 ## Components
 
@@ -40,7 +40,7 @@ End-to-end projects that exercise specific nexus-agents MCP tool groups against 
 
 ### Demos
 
-- **[repo-health-report](https://github.com/nexus-substrate/repo-health-report)** — multi-agent GitHub repo health analyzer (orchestration, expert agents, consensus voting)
+- **[repo-health-report](https://github.com/nexus-substrate/repo-health-report)** — CLI that uses static analysis to assess GitHub repository health
 - **[siteprobe](https://github.com/nexus-substrate/siteprobe)** — fast concurrent endpoint health checker (HTTP, response time, TLS expiry, DNS)
 
 ### Companion projects
